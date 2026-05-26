@@ -25,7 +25,7 @@ const featuredProjects = [
 
 const otherProjects = [
   {
-    title: "Bank Application",
+    title: "Banking Application",
     description:
       "Full-stack banking application with user authentication, account management, and transaction handling built during MEARN Stack training.",
     tech: ["React", "Node.js", "MongoDB", "Express"],
